@@ -6,6 +6,7 @@ import {
   Sparkles as SparklesIcon,
   GraduationCap as GraduationCapIcon,
   MessageSquare as MessageSquareIcon,
+  ShoppingBasket as ShoppingBasketIcon,
   Zap as ZapIcon,
   Users as UsersIcon,
   Cpu as CpuIcon,
@@ -204,6 +205,18 @@ export const az: Translation = {
     showMore: "Daha çox layihə göstər",
     noPublicLink: "Açıq link yoxdur",
     items: [
+      {
+        title: "Nazarabad Shop Landing",
+        company: "Nazarabad Shop",
+        tagline: "Yerli supermarketlərdən asan alış-veriş",
+        description:
+          "Nazarabaddaki yerli supermarketlərdən onlayn alış-veriş xidməti üçün landing səhifəsi — responsiv və SEO üçün optimallaşdırılıb.",
+        stack: [],
+        url: "https://nazarabadshop.ir",
+        urlLabel: "nazarabadshop.ir",
+        accent: "lime",
+        icon: ShoppingBasketIcon,
+      },
       {
         title: "Luko Tələbə Paneli",
         company: "Luko",
@@ -610,6 +623,18 @@ export const it: Translation = {
     noPublicLink: "Nessun link pubblico",
     items: [
       {
+        title: "Landing Nazarabad Shop",
+        company: "Nazarabad Shop",
+        tagline: "Spesa facile dai supermercati locali",
+        description:
+          "Landing page del servizio di spesa online dai supermercati locali di Nazarabad — responsive e ottimizzata per la SEO.",
+        stack: [],
+        url: "https://nazarabadshop.ir",
+        urlLabel: "nazarabadshop.ir",
+        accent: "lime",
+        icon: ShoppingBasketIcon,
+      },
+      {
         title: "Pannello Studente Luko",
         company: "Luko",
         tagline: "Portale studenti e dashboard docente",
@@ -1014,6 +1039,18 @@ export const ar: Translation = {
     showMore: "عرض المزيد من المشاريع",
     noPublicLink: "لا يوجد رابط عام",
     items: [
+      {
+        title: "لاندينغ نظرآباد شوب",
+        company: "نظرآباد شوب",
+        tagline: "تسوّق سهل من السوبرماركت المحلية",
+        description:
+          "صفحة هبوط لخدمة التسوق عبر الإنترنت من السوبرماركت المحلية في نظرآباد — متجاوبة ومهيّأة لمحركات البحث.",
+        stack: [],
+        url: "https://nazarabadshop.ir",
+        urlLabel: "nazarabadshop.ir",
+        accent: "lime",
+        icon: ShoppingBasketIcon,
+      },
       {
         title: "لوحة الطالب — لوكو",
         company: "لوكو",

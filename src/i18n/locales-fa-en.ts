@@ -6,6 +6,7 @@ import {
   Sparkles as SparklesIcon,
   GraduationCap as GraduationCapIcon,
   MessageSquare as MessageSquareIcon,
+  ShoppingBasket as ShoppingBasketIcon,
   Zap as ZapIcon,
   Users as UsersIcon,
   Cpu as CpuIcon,
@@ -198,6 +199,18 @@ export const fa: Translation = {
     showMore: "نمایش پروژه‌های بیشتر",
     noPublicLink: "لینک عمومی ندارد",
     items: [
+      {
+        title: "لندینگ نظرآباد شاپ",
+        company: "نظرآباد شاپ",
+        tagline: "خرید آسان از سوپرمارکت‌های محلی",
+        description:
+          "لندینگ معرفی سرویس خرید آنلاین از سوپرمارکت‌های محلی نظرآباد؛ واکنش‌گرا و بهینه برای سئو.",
+        stack: [],
+        url: "https://nazarabadshop.ir",
+        urlLabel: "nazarabadshop.ir",
+        accent: "lime",
+        icon: ShoppingBasketIcon,
+      },
       {
         title: "موکب (عشاق الرقیه ۳۱۵)",
         company: "پروژه شخصی",
@@ -631,6 +644,18 @@ export const en: Translation = {
     showMore: "Show more projects",
     noPublicLink: "No public link",
     items: [
+      {
+        title: "Nazarabad Shop Landing",
+        company: "Nazarabad Shop",
+        tagline: "Easy shopping from local supermarkets",
+        description:
+          "Landing page for the online shopping service from local supermarkets in Nazarabad — responsive and SEO optimized.",
+        stack: [],
+        url: "https://nazarabadshop.ir",
+        urlLabel: "nazarabadshop.ir",
+        accent: "lime",
+        icon: ShoppingBasketIcon,
+      },
       {
         title: "Mowkab (Oshagh 315)",
         company: "Personal project",
